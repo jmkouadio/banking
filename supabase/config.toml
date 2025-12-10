@@ -1,0 +1,10 @@
+project_id = "ntyuiwmdznjvwhgqobcz"
+
+[functions.paystack-initialize]
+verify_jwt = false
+
+[functions.paystack-verify]
+verify_jwt = false
+
+[functions.paystack-transfer]
+verify_jwt = false
